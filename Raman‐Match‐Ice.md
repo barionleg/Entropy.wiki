@@ -10,6 +10,8 @@ https://rruff.info/
 
 https://github.com/barionleg/Entropy
 
+https://github.com/yjcyxky/raman-spectra-datasets
+
 # RamanMatch
 Application for Raman Spectroscopy Analysis
 
